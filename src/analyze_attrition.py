@@ -3,6 +3,7 @@ from metrics import (
     attrition_rate,
     attrition_by_department,
     attrition_by_overtime,
+    attrition_by_travel,
     average_income_by_attrition,
     satisfaction_summary,
 )
@@ -22,5 +23,6 @@ if __name__ == "__main__":
     print_section("Overall Attrition Rate", f"{attrition_rate(df)}%")
     print_section("Attrition by Department", attrition_by_department(df).to_string(index=False))
     print_section("Attrition by Overtime", attrition_by_overtime(df).to_string(index=False))
+    print_section("Attrition by Travel Frequency", attrition_by_travel(df).to_string(index=False))
     print_section("Average Monthly Income by Attrition", average_income_by_attrition(df).to_string(index=False))
     print_section("Job Satisfaction Summary", satisfaction_summary(df).to_string(index=False))
